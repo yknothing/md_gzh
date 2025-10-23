@@ -12,7 +12,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    if: github.repository == 'doocs/md'
+    if: github.repository == 'yknothing/md_gzh'
     steps:
       - name: Checkout
         uses: actions/checkout@v4
