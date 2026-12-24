@@ -181,3 +181,7 @@ docker run -d -p 8080:80 doocs/md:latest
     </tr>
   </tbody>
 </table>
+
+## License
+
+This repository is a fork of [doocs/md](https://github.com/doocs/md). The upstream material remains under the WTFPL (Do What The Fuck You Want To Public License), Version 2, Copyright (C) 2025 Doocs <admin@doocs.org>, and the upstream license text and copyright notice are kept verbatim in [LICENSE](LICENSE). Modifications and additions in this fork owned by yknothing are licensed under the MIT + NO CLAUDE License (MITNC-1.0), which is included in the same LICENSE file.
